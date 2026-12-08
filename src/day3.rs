@@ -10,8 +10,8 @@ struct Square {
 }
 
 pub fn day3() -> std::io::Result<()> {
-    let file_contents = fs::read_to_string("day3-test-data.txt");
-    let file_contents = fs::read_to_string("day3-test-data-2.txt");
+    // let file_contents = fs::read_to_string("day3-test-data.txt");
+    // let file_contents = fs::read_to_string("day3-test-data-2.txt");
     let file_contents = fs::read_to_string("day3-data.txt")?;
     
     let contents_grid: Vec<Vec<char>> = file_contents
